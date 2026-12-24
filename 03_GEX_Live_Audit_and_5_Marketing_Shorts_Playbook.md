@@ -68,73 +68,66 @@ Chapters:
 
 ***
 
-### SHORT 1 (`Post Today`) · The Breakout Shock Absorber Trap
-* **YouTube Short Title (`93 / 100` vidIQ):** `Why Breakouts Fail Right After You Buy (Order Flow)`
-* **Slice From `1_W-j2puYzM`:** **`[2:58 to 3:59]`** ( tighten to **`~27 seconds`** + drop `short01_breakouts_fail_long_vs_short_gamma_16s_9x16.mp4` on Track 2!)
-* **NEW First Line (`86 / 100 STRONG` `hookscore.py` · Record 2.5s Cold Open):**
-  > "Before you buy that 9:30 AM green breakout candle, why does 1 hidden dealer switch crush your stop loss?"
-* **Frame 0 On Screen Text (`Different Job · Visual Paradox`):** `GREEN BREAKOUT = TRAP` (coral slam badge)
-* **Open Loop & `4.5s` Rehook:** Withholds *which* switch flips dealer behavior until `4.5s`, then rehooks on your cut audio: *"Above the Zero Flip, dealers lean AGAINST your trade..."*
-* **Tight Spoken Cut (`27s` Total):**
-  > **[NEW 2.5s Cold Open]:** "Before you buy that 9:30 AM green breakout candle, why does 1 hidden dealer switch crush your stop loss?"
-  > **[Cut to `1_W-j2puYzM` `3:02 → 3:58`, trim pauses]:** "Above the Zero Gamma Flip, options dealers are in Long Gamma. Every time futures rally up, they are forced to SELL futures into the rally. Every time price dips, they are forced to BUY into the dip. Dealers act like a giant shock absorber, so breakouts fail and fade right back to value. Below the Flip in Short Gamma, the exact same dealer chases WITH price, selling deeper into drops and buying squeezes. Positive Gamma never means bullish, it means dampened moves, which is why..." *(loops mid sentence straight back into "Before you buy that 9:30 AM green breakout candle...")*
-* **Vertical `9:16` Framing Note:** Left/Right sides of `16:9` Slide 04 get cropped on a vertical phone screen! Use **`short01_breakouts_fail_long_vs_short_gamma_16s_9x16.mp4`** (stacks `LONG GAMMA` on top and `SHORT GAMMA` underneath in native `1080x1920`).
+### SHORT 1 (`Post Today`) · 1 Simple Mechanic That Saves Your Breakout Trades
+* **YouTube Short Title (`91 / 100` vidIQ):** `1 Simple Mechanic That Saves Your Breakout Trades`
+* **Slice From `1_W-j2puYzM`:** **`[3:02 to 3:58]`** (`~26 seconds` + drop `short01_breakouts_fail_long_vs_short_gamma_16s_9x16.mp4`!)
+* **NEW Spoken Cold Open (`7,176` View FTMO Declarative DNA · Pick Option A or B):**
+  * **Option A (`Direct Stop Loss Saver`):** *"This one simple mechanic keeps you from getting stopped out on fake breakouts, and it takes five seconds to check before 9:30 AM."*
+  * **Option B (`FTMO & Topstep Funded Proof`):** *"Here is the one simple pre market check that stopped me from blowing FTMO and Topstep accounts on fake breakouts."*
+* **Frame 0 On Screen Badge (`Different Job`):** `1 SIMPLE CHECK SAVES BREAKOUTS` / `5 second pre market check on FTMO & Topstep`
+* **Tight Spoken Cut (`26s` Total):**
+  > **[NEW 2.5s Cold Open]:** "This one simple mechanic keeps you from getting stopped out on fake breakouts, and it takes five seconds to check before 9:30 AM."
+  > **[Cut to `1_W-j2puYzM` `3:02 → 3:58`, trim pauses]:** "Above the Zero Gamma Flip, options dealers are in Long Gamma. Every time futures rally up, they are forced to SELL futures into the rally. Every time price dips, they are forced to BUY into the dip. Dealers act like a giant shock absorber, so breakouts fail and fade right back to value. Below the Flip in Short Gamma, the exact same dealer chases WITH price, selling deeper into drops and buying squeezes. Positive Gamma never means bullish, it means dampened moves, and..." *(loops mid sentence straight back into Word 1)*
 
 ***
 
-### SHORT 2 (`Post Day 2`) · The 2:00 PM Short Seller Killer
-* **YouTube Short Title (`92 / 100` vidIQ):** `Why Quiet Afternoon Rallies Crush Short Sellers (Order Flow)`
-* **Slice From `1_W-j2puYzM`:** **`[5:58 to 6:40]`** (tighten to **`~25 seconds`** + drop `short02_quiet_2pm_grind_0dte_charm_squeeze_16s_9x16.mp4`!)
-* **NEW First Line (`93 / 100 STRONG` `hookscore.py` · Highest Scored Hook!):**
-  > "Before you short a quiet 2 PM rally, why does a ticking clock force dealers to squeeze your stop before 4 PM?"
-* **Frame 0 On Screen Text (`Different Job`):** `2:00 PM SHORT = SQUEEZED` + ticking `0DTE` clock
-* **Open Loop & `4.0s` Rehook:** Viewer wonders how a *clock* squeezes futures; rehooks at `4.0s` with `"Out of the money puts bleed Delta toward zero simply from time passing..."`
+### SHORT 2 (`Post Day 2`) · 1 Simple Trick to Catch Market Open Reversals
+* **YouTube Short Title (`93 / 100` vidIQ):** `1 Simple Trick to Catch Market Open Reversals (Order Flow)`
+* **Slice From `1_W-j2puYzM`:** **`[10:44 to 11:36]`** (`~28 seconds` · your real live ES Put Wall + Vanna trade + `short03_930am_flush_vanna_footprint_reversal_16s_9x16.mp4`!)
+* **NEW Spoken Cold Open (`Pick Option A or B`):**
+  * **Option A (`Direct Stop Loss Saver`):** *"This one simple trick keeps you from shorting the bottom of a 9:30 AM market flush right before price squeezes your stop."*
+  * **Option B (`FTMO & Topstep Funded Proof`):** *"Here is the exact two step check I use on my FTMO and Topstep accounts to catch 9:30 AM reversals instead of getting trapped short."*
+* **Frame 0 On Screen Badge (`Different Job`):** `1 SIMPLE 9:30 AM REVERSAL CHECK`
+* **Tight Spoken Cut (`28s` Total):**
+  > **[NEW 2.5s Cold Open]:** "This one simple trick keeps you from shorting the bottom of a 9:30 AM market flush right before price squeezes your stop."
+  > **[Cut to `1_W-j2puYzM` `10:44 → 11:36`, trim pauses]:** "Watch this live ES flush into the Put Wall. Vanna was extremely positive while VIX spiked, and Hedge Pressure went negative, meaning dealers needed to hedge for the BUY side. Now zoom into the Footprint: sellers were printing at the low, unable to push price down, while Footprint Delta climbed from 690 past 1,800. First buy follow through, second buy follow through, limit order placed, and price ripped straight up off the low, because..." *(loops back into Word 1)*
+
+***
+
+### SHORT 3 (`Post Day 3`) · 1 Simple 2 PM Rule That Saves Your Short Trades
+* **YouTube Short Title (`92 / 100` vidIQ):** `1 Simple 2 PM Rule That Saves Your Short Trades (Order Flow)`
+* **Slice From `1_W-j2puYzM`:** **`[6:03 to 6:38]`** (`~25 seconds` + drop `short02_quiet_2pm_grind_0dte_charm_squeeze_16s_9x16.mp4`!)
+* **NEW Spoken Cold Open (`Pick Option A or B`):**
+  * **Option A (`Direct Stop Loss Saver`):** *"This one simple 2 PM rule keeps you from getting squeezed out of afternoon shorts on zero DTE days."*
+  * **Option B (`FTMO & Topstep Funded Proof`):** *"Here is the one simple afternoon rule that saved me from giving back morning profits on FTMO and Topstep."*
+* **Frame 0 On Screen Badge (`Different Job`):** `1 SIMPLE 2:00 PM SHORT SAVER`
 * **Tight Spoken Cut (`25s` Total):**
-  > **[NEW 2.5s Cold Open]:** "Before you short a quiet 2 PM rally, why does a ticking clock force dealers to squeeze your stop before 4 PM?"
-  > **[Cut to `1_W-j2puYzM` `6:03 → 6:38`, trim pauses]:** "It is called Charm: Delta melting away purely because time is running out. Past lunch on a zero DTE session or OPEX Friday, out of the money puts bleed Delta toward zero simply from time passing. Every five minutes, options dealers must buy back their short futures hedges automatically. Gentle in the morning, and after 1 PM those forced dealer buybacks accelerate upward into a relentless afternoon drift, so..." *(loops mid sentence straight back into "Before you short a quiet 2 PM rally...")*
-* **Vertical `9:16` Framing Note:** `16:9` Slide 08 puts steps on the left and decay curves on the right. Drop **`short02_quiet_2pm_grind_0dte_charm_squeeze_16s_9x16.mp4`** so both the ticking clock and crossing `Put Delta ↓ / Dealer Buybacks ↑` curves sit centered in `1080x1920`.
+  > **[NEW 2.5s Cold Open]:** "This one simple 2 PM rule keeps you from getting squeezed out of afternoon shorts on zero DTE days."
+  > **[Cut to `1_W-j2puYzM` `6:03 → 6:38`, trim pauses]:** "It is called Charm: Delta melting away purely because time is running out. Past lunch on a zero DTE session or OPEX Friday, out of the money puts bleed Delta toward zero simply from time passing. Every five minutes, options dealers must buy back their short futures hedges automatically. Gentle in the morning, and after 1 PM those forced dealer buybacks accelerate upward into a relentless afternoon drift, which is why..." *(loops back into Word 1)*
 
 ***
 
-### SHORT 3 (`Post Day 3`) · Your Real Live ES Put Wall + Vanna Reversal Trade
-* **YouTube Short Title (`93 / 100` vidIQ):** `Why Market Open Drops Reverse Right After You Short`
-* **Slice From `1_W-j2puYzM`:** **`[10:42 to 11:36]`** (tighten to **`~29 seconds`** + combine your zoomed ATAS Footprint crop with `short03_930am_flush_vanna_footprint_reversal_16s_9x16.mp4`!)
-* **NEW First Line (`85 / 100 STRONG` `hookscore.py`):**
-  > "Before you short a 9:30 AM market flush, why do 2 hidden signals turn that red drop into a violent squeeze against your stop?"
-* **Frame 0 On Screen Text (`Different Job`):** `9:30 RED FLUSH = TRAP` (over your real live ATAS Put Wall flush!)
-* **Open Loop & `5.0s` Rehook:** Viewer wants the 2 signals; Signal 1 lands at `4.5s` (`Put Wall + Extreme Positive Vanna + Negative Hedge Pressure`), then rehooks at `11s` (`"Zoom into the Footprint statistics: sellers hit the low and Delta climbs from 690 to 1,800..."`).
-* **Tight Spoken Cut (`29s` Total):**
-  > **[NEW 3.0s Cold Open]:** "Before you short a 9:30 AM market flush, why do 2 hidden signals turn that red drop into a violent squeeze against your stop?"
-  > **[Cut to `1_W-j2puYzM` `10:44 → 11:36`, trim pauses]:** "Watch this live ES flush into the Put Wall. Vanna was extremely positive while VIX spiked, and Hedge Pressure went negative, meaning dealers needed to hedge for the BUY side. Now zoom into the Footprint: sellers were printing at the low, unable to push price down, while Footprint Delta climbed from 690 past 1,800. First buy follow through, second buy follow through, limit order placed, and price ripped straight up off the low, which is..." *(loops back into "Before you short a 9:30 AM market flush...")*
-* **Vertical `9:16` Framing Note:** Your 3 panel `16:9` ATAS screen is too tiny if shown uncropped in `9:16`! Use **`short03_930am_flush_vanna_footprint_reversal_16s_9x16.mp4`** for the `0 to 10s` Put Wall + `+690 → +1,800` Delta surge, then punch zoom `2.4x` directly onto your real ATAS `16R` Footprint limit entry (`11:25 → 11:38`) for the payoff!
-
-***
-
-### SHORT 4 (`Post Day 4`) · Why Futures Move While Price Stands Still
-* **YouTube Short Title (`92 / 100` vidIQ):** `Why Futures Move While Price Stands Still (Order Flow)`
-* **Slice From `1_W-j2puYzM`:** **`[2:08 to 2:57]`** (tighten to **`~23 seconds`**)
-* **NEW First Line (`84 / 100 STRONG` `hookscore.py`):**
-  > "Before you place your next futures stop loss, why do 2 hidden forces move ES while price stands at 0?"
-* **Frame 0 On Screen Text (`Different Job`):** `PRICE FLAT · ORDERS FIRING`
-* **Open Loop & `4.0s` Rehook:** Viewer only knows price action; rehooks at `4.0s` by spotlighting the 3 branches off Delta (`Price / Volatility / Time`).
-* **Tight Spoken Cut (`23s` Total):**
-  > **[NEW 2.5s Cold Open]:** "Before you place your next futures stop loss, why do 2 hidden forces move ES while price stands at 0?"
-  > **[Cut to `1_W-j2puYzM` `2:09 → 2:57`, trim `"you can research them yourself"` filler at `2:41..2:48`]:** "Only one Greek drives an options dealer's futures hedge: Delta, how many futures contracts they must buy or sell right now to stay neutral. Three forces shift Delta: Gamma when price moves, Vanna when VIX spikes or drops, and Charm as time runs out on the clock. Gamma needs price to move first, whereas Vanna and Charm force dealers to buy and sell futures while price stands completely still, so..." *(loops back into "Before you place your next futures stop loss...")*
-* **Vertical `9:16` Framing Note:** Crop `9:16` tightly around the center columns of Slide 03 (`Delta → Gamma / Charm / Vanna`, `x: 380..1360`), or drop `02_broll_greeks_family_tree_build_10s.mp4` zoomed `1.45x` on the 3 glowing branches.
-
-***
-
-### SHORT 5 (`Post Day 5`) · Why Blind Limit Orders on Walls Get Sliced Through
-* **YouTube Short Title (`92 / 100` vidIQ):** `Why Blind Limit Orders on Support Get Crushed (Footprint)`
-* **Slice From `1_W-j2puYzM`:** **`[1:38 to 2:06]` + `[5:22 to 5:39]`** (tighten to **`~24 seconds`**)
-* **NEW First Line (`83 / 100 STRONG` `hookscore.py`):**
-  > "Before you park a limit order on a 7400 wall, why does 1 missing footprint signal blow right through your stop?"
-* **Frame 0 On Screen Text (`Different Job`):** `BLIND LIMIT ORDER = SLICED`
-* **Open Loop & `4.5s` Rehook:** Calls out resting limit traders; rehooks at `4.5s` with `"Even when +807 million sits at 7400..."`
+### SHORT 4 (`Post Day 4`) · 1 Simple Footprint Trick Before You Place a Limit Order
+* **YouTube Short Title (`91 / 100` vidIQ):** `1 Simple Footprint Trick Before You Place a Limit Order`
+* **Slice From `1_W-j2puYzM`:** **`[5:23 to 5:38]` + `[1:39 to 2:06]`** (`~24 seconds`)
+* **NEW Spoken Cold Open:**
+  > "This one simple footprint check saved me more stop losses on FTMO and Topstep than any support line on my chart."
+* **Frame 0 On Screen Badge (`Different Job`):** `NEVER PARK BLIND LIMIT ORDERS`
 * **Tight Spoken Cut (`24s` Total):**
-  > **[NEW 2.5s Cold Open]:** "Before you park a limit order on a 7400 wall, why does 1 missing footprint signal blow right through your stop?"
-  > **[Cut to `1_W-j2puYzM` `5:23 → 5:38` then `1:39 → 2:06`]:** "Even when a massive Call Wall sits underneath price as a floor, options data never gives you a blind limit order entry. There is zero guarantee any wall will hold. If an aggressive fund dumps heavy market volume into that strike, price slices straight through it. Options flow tells you WHERE to look and WHICH regime you are in; ATAS Footprint absorption gives you the trigger, which is why..." *(loops back into "Before you park a limit order on a 7400 wall...")*
-* **Vertical `9:16` Framing Note:** Start centered on Slide 06's `Strike 7400 Call Wall` card (`0 to 7s`), cut to Slide 02's red `✕ not a blind limit order entry` column (`7 to 16s`), and finish on Slide 02's gold rule banner (`16 to 24s`).
+  > **[NEW 2.5s Cold Open]:** "This one simple footprint check saved me more stop losses on FTMO and Topstep than any support line on my chart."
+  > **[Cut to `1_W-j2puYzM` `5:23 → 5:38` then `1:39 → 2:06`]:** "Even when a massive Call Wall sits underneath price as a floor, options data never gives you a blind limit order entry. There is zero guarantee any wall will hold. If an aggressive fund dumps heavy market volume into that strike, price slices straight through it. Options flow tells you WHERE to look and WHICH regime you are in; ATAS Footprint absorption gives you the trigger, and..." *(loops back into Word 1)*
+
+***
+
+### SHORT 5 (`Post Day 5`) · Why Futures Move While Price Stands Still
+* **YouTube Short Title (`92 / 100` vidIQ):** `Why Futures Move While Price Stands Still (Order Flow)`
+* **Slice From `1_W-j2puYzM`:** **`[2:09 to 2:57]`** (`~23 seconds`)
+* **NEW Spoken Cold Open:**
+  > "This one simple mechanic explains why futures suddenly rip through your stop loss even while price was standing completely still."
+* **Frame 0 On Screen Badge (`Different Job`):** `PRICE FLAT · DEALERS BUYING`
+* **Tight Spoken Cut (`23s` Total):**
+  > **[NEW 2.5s Cold Open]:** "This one simple mechanic explains why futures suddenly rip through your stop loss even while price was standing completely still."
+  > **[Cut to `1_W-j2puYzM` `2:09 → 2:57`]:** "Only one Greek drives an options dealer's futures hedge: Delta, how many futures contracts they must buy or sell right now to stay neutral. Three forces shift Delta: Gamma when price moves, Vanna when VIX spikes or drops, and Charm as time runs out on the clock. Gamma needs price to move first, whereas Vanna and Charm force dealers to buy and sell futures while price stands completely still, and..." *(loops back into Word 1)*
 
 ***
 
