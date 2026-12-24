@@ -68,66 +68,58 @@ Chapters:
 
 ***
 
-### SHORT 1 (`Post Today`) · 1 Simple Mechanic That Saves Your Breakout Trades
-* **YouTube Short Title (`91 / 100` vidIQ):** `1 Simple Mechanic That Saves Your Breakout Trades`
-* **Slice From `1_W-j2puYzM`:** **`[3:02 to 3:58]`** (`~26 seconds` + drop `short01_breakouts_fail_long_vs_short_gamma_16s_9x16.mp4`!)
-* **NEW Spoken Cold Open (`7,176` View FTMO Declarative DNA · Pick Option A or B):**
-  * **Option A (`Direct Stop Loss Saver`):** *"This one simple mechanic keeps you from getting stopped out on fake breakouts, and it takes five seconds to check before 9:30 AM."*
-  * **Option B (`FTMO & Topstep Funded Proof`):** *"Here is the one simple pre market check that stopped me from blowing FTMO and Topstep accounts on fake breakouts."*
-* **Frame 0 On Screen Badge (`Different Job`):** `1 SIMPLE CHECK SAVES BREAKOUTS` / `5 second pre market check on FTMO & Topstep`
-* **Tight Spoken Cut (`26s` Total):**
-  > **[NEW 2.5s Cold Open]:** "This one simple mechanic keeps you from getting stopped out on fake breakouts, and it takes five seconds to check before 9:30 AM."
-  > **[Cut to `1_W-j2puYzM` `3:02 → 3:58`, trim pauses]:** "Above the Zero Gamma Flip, options dealers are in Long Gamma. Every time futures rally up, they are forced to SELL futures into the rally. Every time price dips, they are forced to BUY into the dip. Dealers act like a giant shock absorber, so breakouts fail and fade right back to value. Below the Flip in Short Gamma, the exact same dealer chases WITH price, selling deeper into drops and buying squeezes. Positive Gamma never means bullish, it means dampened moves, and..." *(loops mid sentence straight back into Word 1)*
+### SHORT 1 (`Your Hook #1`) · Stopped Blowing Funded Accounts
+* **Primary Title (`92 / 100` vidIQ):** `Why Futures Move While Price Stands Still (Order Flow)` *(Alt `86`: `1 Simple Trick That Stopped Me From Blowing Funded Accounts`)*
+* **Slice From `1_W-j2puYzM`:** **`[2:09 to 2:57]`** (`~24 seconds`)
+* **Polished Cold Open (`3.2s` · Your Hook #1 + Open Loop Twist):**
+  > "This one simple trick stopped me from blowing my funded accounts. I stopped watching just candles and started checking what forces market makers to buy and sell."
+* **Frame 0 On Screen Text:** `PRICE FLAT · ORDERS FIRING`
+* **Full `24s` Word for Word Script:**
+  > "This one simple trick stopped me from blowing my funded accounts. I stopped watching just candles and started checking what forces market makers to buy and sell. Only one Greek drives an options dealer's futures hedge: Delta, how many futures contracts they must buy or sell right now to stay neutral. Three forces shift Delta: Gamma when price moves, Vanna when VIX spikes or drops, and Charm as time runs out on the clock. Gamma needs price to move first, whereas Vanna and Charm force dealers to buy and sell futures while price stands completely still. Knowing that..." *(loops back into Word 1)*
 
 ***
 
-### SHORT 2 (`Post Day 2`) · 1 Simple Trick to Catch Market Open Reversals
-* **YouTube Short Title (`93 / 100` vidIQ):** `1 Simple Trick to Catch Market Open Reversals (Order Flow)`
-* **Slice From `1_W-j2puYzM`:** **`[10:44 to 11:36]`** (`~28 seconds` · your real live ES Put Wall + Vanna trade + `short03_930am_flush_vanna_footprint_reversal_16s_9x16.mp4`!)
-* **NEW Spoken Cold Open (`Pick Option A or B`):**
-  * **Option A (`Direct Stop Loss Saver`):** *"This one simple trick keeps you from shorting the bottom of a 9:30 AM market flush right before price squeezes your stop."*
-  * **Option B (`FTMO & Topstep Funded Proof`):** *"Here is the exact two step check I use on my FTMO and Topstep accounts to catch 9:30 AM reversals instead of getting trapped short."*
-* **Frame 0 On Screen Badge (`Different Job`):** `1 SIMPLE 9:30 AM REVERSAL CHECK`
-* **Tight Spoken Cut (`28s` Total):**
-  > **[NEW 2.5s Cold Open]:** "This one simple trick keeps you from shorting the bottom of a 9:30 AM market flush right before price squeezes your stop."
-  > **[Cut to `1_W-j2puYzM` `10:44 → 11:36`, trim pauses]:** "Watch this live ES flush into the Put Wall. Vanna was extremely positive while VIX spiked, and Hedge Pressure went negative, meaning dealers needed to hedge for the BUY side. Now zoom into the Footprint: sellers were printing at the low, unable to push price down, while Footprint Delta climbed from 690 past 1,800. First buy follow through, second buy follow through, limit order placed, and price ripped straight up off the low, because..." *(loops back into Word 1)*
+### SHORT 2 (`Your Hook #2`) · Simple 2 Step Funded Account Checklist
+* **Primary Title (`93 / 100` vidIQ):** `1 Simple Trick to Catch Market Open Reversals (Order Flow)` *(Alt `83`: `My Simple 2 Step Checklist to Avoid Trading Traps`)*
+* **Slice From `1_W-j2puYzM`:** **`[10:44 to 11:36]`** (`~28 seconds` · your real live ES Put Wall + Vanna trade + `short03_930am_flush_vanna_footprint_reversal_16s_9x16.mp4`)
+* **Polished Cold Open (`3.0s` · Your Hook #2 Sharpened):**
+  > "This is the simple two step checklist I use on my funded accounts so I never get trapped shorting the bottom."
+* **Frame 0 On Screen Text:** `1 SIMPLE 9:30 AM REVERSAL CHECK`
+* **Full `28s` Word for Word Script:**
+  > "This is the simple two step checklist I use on my funded accounts so I never get trapped shorting the bottom. Step one is the options map: watch this live ES flush into the Put Wall while Vanna was extremely positive and Hedge Pressure went negative, meaning dealers had to hedge for the BUY side. Step two is the Footprint trigger: sellers hit the low, price refused to drop, and Footprint Delta climbed from 690 past 1,800. Two buy follow throughs printed, I placed my limit order, and price ripped straight up, and..." *(loops back into Word 1)*
 
 ***
 
-### SHORT 3 (`Post Day 3`) · 1 Simple 2 PM Rule That Saves Your Short Trades
-* **YouTube Short Title (`92 / 100` vidIQ):** `1 Simple 2 PM Rule That Saves Your Short Trades (Order Flow)`
-* **Slice From `1_W-j2puYzM`:** **`[6:03 to 6:38]`** (`~25 seconds` + drop `short02_quiet_2pm_grind_0dte_charm_squeeze_16s_9x16.mp4`!)
-* **NEW Spoken Cold Open (`Pick Option A or B`):**
-  * **Option A (`Direct Stop Loss Saver`):** *"This one simple 2 PM rule keeps you from getting squeezed out of afternoon shorts on zero DTE days."*
-  * **Option B (`FTMO & Topstep Funded Proof`):** *"Here is the one simple afternoon rule that saved me from giving back morning profits on FTMO and Topstep."*
-* **Frame 0 On Screen Badge (`Different Job`):** `1 SIMPLE 2:00 PM SHORT SAVER`
-* **Tight Spoken Cut (`25s` Total):**
-  > **[NEW 2.5s Cold Open]:** "This one simple 2 PM rule keeps you from getting squeezed out of afternoon shorts on zero DTE days."
-  > **[Cut to `1_W-j2puYzM` `6:03 → 6:38`, trim pauses]:** "It is called Charm: Delta melting away purely because time is running out. Past lunch on a zero DTE session or OPEX Friday, out of the money puts bleed Delta toward zero simply from time passing. Every five minutes, options dealers must buy back their short futures hedges automatically. Gentle in the morning, and after 1 PM those forced dealer buybacks accelerate upward into a relentless afternoon drift, which is why..." *(loops back into Word 1)*
+### SHORT 3 (`Your Hook #3`) · Save Your Morning Profits After Lunch
+* **Primary Title (`92 / 100` vidIQ):** `1 Simple 2 PM Rule That Saves Your Short Trades (Order Flow)` *(Alt `84`: `1 Simple Rule So You Never Lose Your Morning Profits`)*
+* **Slice From `1_W-j2puYzM`:** **`[6:03 to 6:38]`** (`~25 seconds` + `short02_quiet_2pm_grind_0dte_charm_squeeze_16s_9x16.mp4`)
+* **Polished Cold Open (`2.8s` · Your Hook #3 Sharpened):**
+  > "Here is one simple rule that will save you from giving back your morning profits after lunch."
+* **Frame 0 On Screen Text:** `1 SIMPLE 2:00 PM SHORT SAVER`
+* **Full `25s` Word for Word Script:**
+  > "Here is one simple rule that will save you from giving back your morning profits after lunch. Never blind short a quiet afternoon grind on a zero DTE day. It is called Charm: Delta melting away purely because time is running out. Past lunch, out of the money puts bleed Delta toward zero simply from time passing, so every five minutes dealers must buy back their short futures hedges automatically. After 1 PM those forced dealer buybacks accelerate into a relentless afternoon drift, and..." *(loops back into Word 1)*
 
 ***
 
-### SHORT 4 (`Post Day 4`) · 1 Simple Footprint Trick Before You Place a Limit Order
-* **YouTube Short Title (`91 / 100` vidIQ):** `1 Simple Footprint Trick Before You Place a Limit Order`
+### SHORT 4 (`Your Hook #4`) · Simple Footprint Check Against Stop Outs
+* **Primary Title (`91 / 100` vidIQ):** `1 Simple Footprint Trick Before You Place a Limit Order` *(Alt `87`: `This Simple Footprint Check Saves You From Getting Stopped Out`)*
 * **Slice From `1_W-j2puYzM`:** **`[5:23 to 5:38]` + `[1:39 to 2:06]`** (`~24 seconds`)
-* **NEW Spoken Cold Open:**
-  > "This one simple footprint check saved me more stop losses on FTMO and Topstep than any support line on my chart."
-* **Frame 0 On Screen Badge (`Different Job`):** `NEVER PARK BLIND LIMIT ORDERS`
-* **Tight Spoken Cut (`24s` Total):**
-  > **[NEW 2.5s Cold Open]:** "This one simple footprint check saved me more stop losses on FTMO and Topstep than any support line on my chart."
-  > **[Cut to `1_W-j2puYzM` `5:23 → 5:38` then `1:39 → 2:06`]:** "Even when a massive Call Wall sits underneath price as a floor, options data never gives you a blind limit order entry. There is zero guarantee any wall will hold. If an aggressive fund dumps heavy market volume into that strike, price slices straight through it. Options flow tells you WHERE to look and WHICH regime you are in; ATAS Footprint absorption gives you the trigger, and..." *(loops back into Word 1)*
+* **Polished Cold Open (`2.8s` · Your Hook #4 Sharpened):**
+  > "This simple footprint check saves me from getting stopped out every time price hits a major level."
+* **Frame 0 On Screen Text:** `NEVER PARK BLIND LIMIT ORDERS`
+* **Full `24s` Word for Word Script:**
+  > "This simple footprint check saves me from getting stopped out every time price hits a major level. Even when a massive Call Wall sits underneath price as a floor, options data never gives you a blind limit order entry. There is zero guarantee any wall will hold. If an aggressive fund dumps heavy market volume into that strike, price slices straight through your stop. Options flow tells you WHERE to look, and Footprint absorption gives you the actual entry trigger, which is why..." *(loops back into Word 1)*
 
 ***
 
-### SHORT 5 (`Post Day 5`) · Why Futures Move While Price Stands Still
-* **YouTube Short Title (`92 / 100` vidIQ):** `Why Futures Move While Price Stands Still (Order Flow)`
-* **Slice From `1_W-j2puYzM`:** **`[2:09 to 2:57]`** (`~23 seconds`)
-* **NEW Spoken Cold Open:**
-  > "This one simple mechanic explains why futures suddenly rip through your stop loss even while price was standing completely still."
-* **Frame 0 On Screen Badge (`Different Job`):** `PRICE FLAT · DEALERS BUYING`
-* **Tight Spoken Cut (`23s` Total):**
-  > **[NEW 2.5s Cold Open]:** "This one simple mechanic explains why futures suddenly rip through your stop loss even while price was standing completely still."
-  > **[Cut to `1_W-j2puYzM` `2:09 → 2:57`]:** "Only one Greek drives an options dealer's futures hedge: Delta, how many futures contracts they must buy or sell right now to stay neutral. Three forces shift Delta: Gamma when price moves, Vanna when VIX spikes or drops, and Charm as time runs out on the clock. Gamma needs price to move first, whereas Vanna and Charm force dealers to buy and sell futures while price stands completely still, and..." *(loops back into Word 1)*
+### SHORT 5 (`Your Hook #5`) · Tell Breakouts From Mean Reversion Rejections
+* **Primary Title (`90 / 100` vidIQ):** `How to Tell Breakouts From Fakeouts With 1 Simple Trick` *(Alt `91`: `1 Simple Mechanic That Saves Your Breakout Trades`)*
+* **Slice From `1_W-j2puYzM`:** **`[3:02 to 3:58]`** (`~26 seconds` + `short01_breakouts_fail_long_vs_short_gamma_16s_9x16.mp4`)
+* **Polished Cold Open (`3.0s` · Your Hook #5 Without Risky `"Predict"` Claim):**
+  > "You can tell if today wants to break out or reject back into the range with this one simple trick."
+* **Frame 0 On Screen Text:** `1 SIMPLE CHECK SAVES BREAKOUTS`
+* **Full `26s` Word for Word Script:**
+  > "You can tell if today wants to break out or reject back into the range with this one simple trick. Check which side of the Zero Gamma Flip price is trading on. Above the Flip, options dealers are in Long Gamma: every time futures rally, they are forced to SELL into the rip, and every time price dips, they BUY the dip. Breakouts reject and mean revert right back to value. Below the Flip in Short Gamma, the exact same dealer chases WITH price, fueling real breakouts and fast drops, so..." *(loops back into Word 1)*
 
 ***
 
